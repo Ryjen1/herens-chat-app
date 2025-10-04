@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+          <script>
+            // Browser polyfill for wallet libraries
+            if (typeof global === 'undefined') {
+              window.global = window;
+            }
+
+            // Buffer polyfill
+            if (typeof Buffer === 'undefined') {
+              window.Buffer = {
+                isBuffer: function(obj) {
+                  return obj && obj.constructor && obj.constructor.name === 'Buffer';
+                }
+              };
+            }
+
+            // Util polyfill
+            if (typeof util === 'undefined') {
+              window.util = {};
+            }
+
+            // Process polyfill
+            if (typeof process === 'undefined') {
+              window.process = {
+                env: {},
+                version: '',
+                versions: {}
+              };
+            }
+          </script>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HerENS</title>
+    <script type="module" crossorigin src="/assets/index-B5zqzRpj.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-D-GQvI07.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
